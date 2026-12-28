@@ -191,9 +191,7 @@ chessbot.exe        # Windows
 
 ---
 
-## 👤 Author
 
-**Mauryavardhan Singh**  
 Built from scratch in C++17 — board representation, rules engine, terminal UI, and custom AI included.
 
 ---
