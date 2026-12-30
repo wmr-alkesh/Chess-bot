@@ -13,7 +13,6 @@
  *     2 = Medium, 3 = Hard).
  *   - Cross-platform terminal UI (Windows via Win32 API / macOS+Linux via ANSI).
  *
- * @author  Mauryavardhan Singh
  */
 // game.cpp - Single-file ChessBot
 // Merged from main.cpp, chess.h, chess.cpp, player.cpp, path_node.cpp, bot.cpp
